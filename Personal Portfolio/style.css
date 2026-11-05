@@ -1,14 +1,14 @@
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #f4f4f6;
-    color: #333333;
+    background-color: #3c004d;
+    color: #f0e6ff;
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 16px;
 }
 
 h1, h2, h3 {
-    color: #80669d;
+    color: #ffffff;
 }
 
 p {
@@ -28,11 +28,10 @@ nav ul {
     gap: 16px;
     margin: 8px 0 0 0;
     padding: 0;
-    list-style: none;
 }
 
 nav a {
-    color: #80669d;
+    color: #ffffff;
     text-decoration: none;
     font-weight: bold;
 }
@@ -44,7 +43,7 @@ nav a {
 }
 
 .card {
-    background-color: #80669d;
+    background-color: #3c004d;
     color: #ffffff;
     padding: 16px;
     border: 2px solid #e5e7eb;
@@ -54,7 +53,7 @@ nav a {
 
 @media (min-width: 768px) {
     body {
-        background-color: #e3eefa;
+        background-color: #3c004d;
     } 
     .card-grid {
         grid-template-columns: 1fr 1fr;
@@ -63,7 +62,7 @@ nav a {
 
 @media (min-width: 1200px) {
     body {
-        background-color: #e6f2e1;
+        background-color: #3c004d;
     }
     .card-grid {
         grid-template-columns: 1fr 1fr 1fr 1fr;
