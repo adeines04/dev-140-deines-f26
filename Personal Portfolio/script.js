@@ -4,7 +4,7 @@ const projectCards = document.querySelectorAll(".project-card");
 if(filterButtons.length > 0 && projectCards.length > 0) {
     filterButtons.forEach((button) => {
         button.addEventListener("click", () => {
-            const selectedCategory = button.CDATA_SECTION_NODE.filter;
+            const selectedCategory = button.dataset.filter;
             filterButtons.forEach((btn) => {
                 btn.setAttribute("aria-pressed", String(btn === button));
             });
@@ -117,7 +117,7 @@ if(contactForm) {
         if(formStatus) {
             formStatus.textContent = "Thank you! Your message passed validation (demo form nothing sent).";
         }
-        contactForm.requestFullscreen();
+        contactForm.reset();
     });
 }
 
@@ -129,7 +129,7 @@ if(loadGithubBtn && githubProfileContainer) {
         githubProfileContainer.textContent = "Loading GitHub profile...";
 
         try {
-            const response = await fetch("https://api.github.com/users.adeines04");
+            const response = await fetch("https://api.github.com/users/adeines04");
             if(!response.ok) {
                 throw new Error(`GitHub request failed (${response.status})`);
             }
