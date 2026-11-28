@@ -26,18 +26,24 @@
     <main id="main-content">
         <section>
             <h2>Featured Work</h2>
+            <div class="filter-controls" role="group" aria-label="Filter projects by category".>
+                <button type="button" class="filter-btn" data-filter="all" aria-pressede="true">All</button>
+                <button type="button" class="filter-btn" data-filter="web" aria-pressede="false">Web</button>
+                <button type="button" class="filter-btn" data-filter="design" aria-pressed="false">Design</button>
+            </div>
+
             <div class="card-grid">
-                <div class="project-card">
+                <div class="project-card" data-category="web">
                     <h3>Project 1</h3>
                     <p>First project's short description.</p>
                 </div>
 
-                <div class="project-card">
+                <div class="project-card" data-category="design">
                     <h3>Project 2</h3>
                     <p>Second project's short description.</p>
                 </div>
 
-                <div class="project-card">
+                <div class="project-card" data-category="web">
                     <h3>Project 3</h3>
                     <p>Third project's short description.</p>
                 </div>
@@ -48,5 +54,7 @@
     <footer>
         <p>&copy; 2026 My Portfolio</p>
     </footer>
+    <script src="script.js"></script>
+
 </body>
 </html>
