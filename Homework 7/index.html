@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Interactive DOM Project</title>
+        <style>
+            body {
+                font-family: system-ui, sans-serif;
+                max-width: 600px;
+                margin: 2rem auto;
+                padding: 0 1rem;
+                line-height: 1.5;
+            }
+
+            .highlight-banner {
+                padding: 1rem;
+                border-radius: 8px;
+                background-color: #f0f4ff;
+                border: 2px solid #4f46e5;
+                margin-bottom: 1.5rem;
+                transition: background-color 0.2s ease, border-color 0.2s ease;
+            }
+
+            .highlight-banner.active-typing {
+                background-color: #fef3c7;
+                border-color: #d97706;
+            }
+            .list-item {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 0.5rem o.75rem;
+                border-bottom: 1px solid #e5e7eb;
+            }
+
+            .remove-btn {
+                margin-left: 1rem;
+                cursor: pointer;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>DOM Playground</h1>
+        <section>
+            <p id="statusText">Status: Ready to explore DOM events.</p>
+            <button id="updateTextBtn" type="button">Change Status Message</button>
+        </section>
+        <hr />
+        <section>
+            <label for="liveInput">Type to change preview style:</label><br />
+            <input id="liveInput" type="text" placeholder="Start typing here..."/>
+            <div id="stylePreview" class="highlight-banner">Live preview text: <em>Waiting for input...</em></div>
+        </section>
+        <hr />
+        <section>
+            <h2>My Dynamic List</h2>
+            <input id="itemInput" type="text" placeholder="Add a new item..."/>
+            <button id="addItemBtn" type="button">Add Item</button>
+            <ul id="dynamicList"></ul>
+        </section>
+        <script src="script.js"></script>
+    </body>
+</html>
