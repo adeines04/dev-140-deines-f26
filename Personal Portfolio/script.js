@@ -115,7 +115,7 @@ if(contactForm) {
         }
 
         if(formStatus) {
-            formStatus.textContent = "Thank you! Your message passed validation (demo form nothing sent).";
+            formStatus.textContent = "Thank you! Your message passed validation (demo form - nothing sent).";
         }
         contactForm.reset();
     });
