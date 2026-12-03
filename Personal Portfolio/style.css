@@ -149,7 +149,7 @@ nav a:focus, nav a:hover {
 
 .filter-btn:hover, .filter-btn:focus, .filter-btn[aria-pressed="true"] {
     background-color: #a855f7;
-    color: #ffffff;
+    color: #1a0022;
     outline: 3px solid #ffd700;
     outline-offset: 2px;
 }
