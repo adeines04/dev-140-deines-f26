@@ -62,6 +62,46 @@ nav a:focus, nav a:hover {
     margin-bottom: 16px;
 }
 
+.project-card {
+  background-color: #2a0036;
+  color: #f0e6ff;
+  padding: 16px;
+  border: 2px solid #a855f7;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.project-card figure {
+  margin: 0;
+}
+
+.project-card img {
+  display: block;
+  width: 100%;
+  max-width: 240px;
+  height: 120px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+.project-card figcaption {
+  font-size: 0.875rem;
+  color: #f0e6ff;
+  margin-top: 6px;
+}
+
+.project-card h3 {
+  margin: 4px 0 0 0;
+  font-size: 1.15rem;
+}
+
+.project-card p {
+  margin: 0;
+  font-size: 1rem;
+}
+
 .contact-form fieldset {
     border: 2px solid #a855f7;
     border-radius: 8px;
